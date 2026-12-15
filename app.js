@@ -677,68 +677,15 @@
   /* App                                                                 */
   /* ------------------------------------------------------------------ */
 
-  const root = document.documentElement;
   const fileInput = document.getElementById('file-input');
   const openButton = document.getElementById('open-button');
-  const themeButton = document.getElementById('theme-button');
   const printButton = document.getElementById('print-button');
   const emptyState = document.getElementById('empty-state');
   const preview = document.getElementById('preview');
   const toast = document.getElementById('toast');
-  const themeColor = document.querySelector('meta[name="theme-color"]');
-  const colorSchemeQuery = window.matchMedia
-    ? window.matchMedia('(prefers-color-scheme: light)')
-    : null;
 
-  const THEME_KEY = 'md-renderer-theme';
   let toastTimer = null;
   let hasDocument = false;
-
-  function savedTheme() {
-    try {
-      const value = localStorage.getItem(THEME_KEY);
-      return value === 'dark' || value === 'light' ? value : null;
-    } catch (_) {
-      return null;
-    }
-  }
-
-  function syncThemeButton() {
-    const nextTheme = root.dataset.theme === 'light' ? 'dark' : 'light';
-    const label = `Switch to ${nextTheme} theme`;
-    themeButton.setAttribute('aria-label', label);
-    themeButton.title = label;
-
-    if (themeColor) {
-      themeColor.content = root.dataset.theme === 'light' ? '#fbfbfa' : '#0a0a0b';
-    }
-  }
-
-  function setTheme(theme, persist) {
-    root.dataset.theme = theme;
-
-    if (persist) {
-      try {
-        localStorage.setItem(THEME_KEY, theme);
-      } catch (_) {}
-    }
-
-    syncThemeButton();
-  }
-
-  themeButton.addEventListener('click', () => {
-    setTheme(root.dataset.theme === 'light' ? 'dark' : 'light', true);
-  });
-
-  if (colorSchemeQuery && typeof colorSchemeQuery.addEventListener === 'function') {
-    colorSchemeQuery.addEventListener('change', (event) => {
-      if (!savedTheme()) {
-        setTheme(event.matches ? 'light' : 'dark', false);
-      }
-    });
-  }
-
-  syncThemeButton();
 
   function showToast(message) {
     window.clearTimeout(toastTimer);

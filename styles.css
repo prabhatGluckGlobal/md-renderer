@@ -1,40 +1,11 @@
 :root {
+  color-scheme: light;
   --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
   --content-width: 1200px;
   --page-x: clamp(1.25rem, 4vw, 2rem);
   --radius: 0.55rem;
-}
-
-:root,
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #0a0a0b;
-  --bg-elevated: rgba(22, 22, 25, 0.82);
-  --text: #c8c8ce;
-  --text-strong: #f4f4f6;
-  --heading: #f7f7f8;
-  --muted: #8d8d96;
-  --border: #29292e;
-  --border-strong: #393940;
-  --button-bg: rgba(255, 255, 255, 0.055);
-  --button-border: rgba(255, 255, 255, 0.11);
-  --button-hover: rgba(255, 255, 255, 0.1);
-  --accent: #8ab4f8;
-  --accent-soft: rgba(138, 180, 248, 0.18);
-  --code-bg: #151518;
-  --code-border: #2a2a31;
-  --selection: rgba(138, 180, 248, 0.28);
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-  --toast-bg: #1d1d22;
-  --toast-border: #34343c;
-  --toast-text: #f2f2f4;
-}
-
-:root[data-theme="light"] {
-  color-scheme: light;
   --bg: #fbfbfa;
-  --bg-elevated: rgba(255, 255, 255, 0.86);
   --text: #424248;
   --text-strong: #1c1c20;
   --heading: #111114;
@@ -45,11 +16,9 @@
   --button-border: rgba(24, 24, 27, 0.12);
   --button-hover: #f4f4f5;
   --accent: #1d4ed8;
-  --accent-soft: rgba(29, 78, 216, 0.1);
   --code-bg: #f5f5f6;
   --code-border: #e4e4e7;
   --selection: rgba(29, 78, 216, 0.18);
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
   --toast-bg: #18181b;
   --toast-border: #2d2d33;
   --toast-text: #fafafa;
@@ -154,24 +123,6 @@ button {
 .tool-button:disabled {
   opacity: 0.38;
   cursor: not-allowed;
-}
-
-.theme-icon-moon,
-.theme-label-dark {
-  display: none;
-}
-
-:root[data-theme="light"] .theme-icon-sun,
-:root[data-theme="light"] .theme-label-light {
-  display: none;
-}
-
-:root[data-theme="light"] .theme-icon-moon {
-  display: block;
-}
-
-:root[data-theme="light"] .theme-label-dark {
-  display: inline;
 }
 
 /* Page and empty state */
@@ -281,11 +232,13 @@ button {
 
 .markdown-body h1 {
   margin: 0 0 8px;
+  color: #172b4d;
   font-size: 1.65rem;
 }
 
 .markdown-body h2 {
   margin: 24px 0px 8px;
+  color: #172b4d;
   font-size: 1.12rem;
 }
 
@@ -439,7 +392,7 @@ button {
 }
 
 .markdown-body th {
-  background: #1d4ed8;
+  background: #172b4d;
   color: #ffffff;
   font-weight: 700;
 }
@@ -539,9 +492,7 @@ button {
 /* Print */
 
 @media print {
-  :root,
-  :root[data-theme="dark"],
-  :root[data-theme="light"] {
+  :root {
     color-scheme: light;
     --bg: #ffffff;
     --text: #1f2937;
