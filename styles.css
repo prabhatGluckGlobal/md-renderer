@@ -385,6 +385,7 @@ button {
 .markdown-body td {
   padding: 0.6rem 0.9rem;
   border: 0;
+  border-right: 1px solid #e8edf3;
   border-bottom: 1px solid #e8edf3;
   color: #334155;
   text-align: left;
@@ -394,6 +395,7 @@ button {
 .markdown-body th {
   background: #172b4d;
   border-bottom: 0;
+  border-right-color: #33507a;
   color: #ffffff;
   font-weight: 700;
 }
@@ -409,6 +411,11 @@ button {
   border-radius: 0;
   background: none;
   color: inherit;
+}
+
+.markdown-body th:last-child,
+.markdown-body td:last-child {
+  border-right: 0;
 }
 
 .markdown-body tr:last-child td {
