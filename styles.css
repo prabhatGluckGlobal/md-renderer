@@ -233,18 +233,19 @@ button {
 .markdown-body h1 {
   margin: 0 0 8px;
   color: #172b4d;
-  font-size: 1.65rem;
+  font-size: 28px;
 }
 
 .markdown-body h2 {
   margin: 24px 0px 8px;
   color: #172b4d;
-  font-size: 1.12rem;
+  font-size: 22px;
 }
 
 .markdown-body h3 {
   margin: 20px 0px 5px;
-  font-size: 1rem;
+  color: #172b4d;
+  font-size: 18px;
 }
 
 .markdown-body h4 {
@@ -479,10 +480,6 @@ button {
   .markdown-body {
     font-size: 0.93rem;
   }
-
-  .markdown-body h1 {
-    font-size: 1.5rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -550,15 +547,15 @@ button {
   }
 
   .markdown-body h1 {
-    font-size: 20pt;
+    font-size: 28px;
   }
 
   .markdown-body h2 {
-    font-size: 14pt;
+    font-size: 22px;
   }
 
   .markdown-body h3 {
-    font-size: 12pt;
+    font-size: 18px;
   }
 
   .markdown-body a {
