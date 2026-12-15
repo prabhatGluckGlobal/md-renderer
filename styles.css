@@ -439,8 +439,8 @@ button {
 }
 
 .markdown-body th {
-  background: none;
-  color: inherit;
+  background: var(--code-bg);
+  color: var(--text);
   font-weight: 700;
 }
 
