@@ -201,7 +201,7 @@ button {
 /* Markdown content */
 
 .markdown-body {
-  min-width: 900px;
+  min-width: 720px;
   max-width: var(--content-width);
   margin: 0 auto;
   color: var(--text);
