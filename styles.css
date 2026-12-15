@@ -370,7 +370,7 @@ button {
 
 .markdown-body .table-wrap {
   margin: 8px 0;
-  border: 2px solid var(--heading);
+  border: 1px solid #e2e8f0;
   border-radius: 0;
   overflow-x: auto;
 }
@@ -383,18 +383,23 @@ button {
 
 .markdown-body th,
 .markdown-body td {
-  padding: 0.55rem 0.75rem;
-  border-right: 2px solid var(--heading);
-  border-bottom: 2px solid var(--heading);
-  color: var(--heading);
+  padding: 0.6rem 0.9rem;
+  border: 0;
+  border-bottom: 1px solid #e8edf3;
+  color: #334155;
   text-align: left;
   vertical-align: top;
 }
 
 .markdown-body th {
   background: #172b4d;
+  border-bottom: 0;
   color: #ffffff;
   font-weight: 700;
+}
+
+.markdown-body tbody tr:nth-child(even) {
+  background: #f4f7fb;
 }
 
 .markdown-body th code,
@@ -404,11 +409,6 @@ button {
   border-radius: 0;
   background: none;
   color: inherit;
-}
-
-.markdown-body th:last-child,
-.markdown-body td:last-child {
-  border-right: 0;
 }
 
 .markdown-body tr:last-child td {
