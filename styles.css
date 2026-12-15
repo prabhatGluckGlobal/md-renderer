@@ -250,6 +250,7 @@ button {
 /* Markdown content */
 
 .markdown-body {
+  min-width: 900px;
   max-width: var(--content-width);
   margin: 0 auto;
   color: var(--text);
@@ -415,7 +416,7 @@ button {
 }
 
 .markdown-body .table-wrap {
-  margin: 1rem 16px 1.25rem;
+  margin: 1rem 0 1.25rem;
   border: 2px solid var(--accent);
   border-radius: 0;
   overflow-x: auto;
@@ -423,7 +424,6 @@ button {
 
 .markdown-body table {
   width: 100%;
-  min-width: 900px;
   border-collapse: collapse;
   font-size: 0.88rem;
 }
@@ -575,6 +575,7 @@ button {
   }
 
   .markdown-body {
+    min-width: 0;
     max-width: none;
     color: #1f2937;
     font-size: 11pt;
@@ -612,7 +613,6 @@ button {
   }
 
   .markdown-body table {
-    min-width: 0;
     font-size: 9.5pt;
   }
 
