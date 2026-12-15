@@ -416,7 +416,7 @@ button {
 }
 
 .markdown-body .table-wrap {
-  margin: 1rem 0 1.25rem;
+  margin: 8px 0;
   border: 2px solid var(--heading);
   border-radius: 0;
   overflow-x: auto;
