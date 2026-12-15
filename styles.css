@@ -416,7 +416,7 @@ button {
 
 .markdown-body .table-wrap {
   margin: 1rem 16px 1.25rem;
-  border: 1px solid var(--accent);
+  border: 2px solid var(--accent);
   border-radius: 0;
   overflow-x: auto;
 }
@@ -431,15 +431,13 @@ button {
 .markdown-body th,
 .markdown-body td {
   padding: 0.55rem 0.75rem;
-  border-right: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
   text-align: left;
   vertical-align: top;
 }
 
 .markdown-body th {
-  border-right-color: var(--accent);
-  border-bottom: 1px solid var(--accent);
   background: var(--accent-soft);
   color: var(--accent);
   font-weight: 650;
